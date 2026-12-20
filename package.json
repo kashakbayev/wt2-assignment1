@@ -1,11 +1,19 @@
 {
   "name": "assignment1-kashakbayev",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Events JSON API in pure Node.js (Web Technologies 2, Assignment 1, variant 5)",
+  "main": "src/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "keywords": [],
-  "type": "commonjs"
+  "type": "commonjs",
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3"
+  }
 }
